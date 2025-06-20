@@ -1,0 +1,5 @@
+Next ideas:
+  - The starting pattern be set manually by the user -- or from file
+  - The starting pattern be saved for sorting with other algorithms -- with a button for a new randomized starting pattern
+  - Add a simple button that start sorting and recording time for each algorithm one by one automatically
+  - Replace the record numbers with bars (bar chart) and condense the container vertically.

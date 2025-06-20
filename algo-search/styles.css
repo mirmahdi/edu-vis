@@ -1,0 +1,167 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  margin: 20px 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.main-area {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.controls {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: 120px 30px 1fr 60px;
+  gap: 10px 10px;
+  align-items: center;
+}
+
+.control-label {
+  text-align: left;
+  font-weight: 500;
+}
+
+.control-value {
+  font-family: monospace;
+  text-align: right;
+}
+
+.control-grid input[type="range"],
+.control-grid select {
+  width: 100%;
+}
+
+.icon-button {
+  font-size: 24px;
+  background: none;
+  border: none;
+  width: 60px;
+  height: 40px;
+  cursor: pointer;
+  color: #0d6efd; /* consistent blue */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.icon-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.icon-button:hover:enabled {
+  transform: scale(1.1);
+}
+
+#voice.sound-on,
+#voice.sound-off {
+  color: #0d6efd;
+}
+
+.record-panel {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  width: 250px;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.record-panel h3 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.record-slider-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  width: 100%;
+  max-width: 210px;
+}
+
+.slider-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.slider-label {
+  font-weight: 500;
+}
+
+.slider-value {
+  font-family: monospace;
+  width: 32px;
+  text-align: right;
+}
+
+#record-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+#record-list li {
+  margin-bottom: 8px;
+}
+
+#bar-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 400px;
+  margin: 0 auto 20px;
+  width: 90%;
+  background: white;
+  border: 1px solid #ccc;
+  overflow: hidden;
+}
+
+.bar {
+  margin: 0 1px;
+  background: teal;
+  transition: height 0.2s;
+}
+
+.bar.active {
+  background: red;
+}
+
+.bar.sorted {
+  background: limegreen;
+}
+
+.dashboard {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.dashboard span {
+  margin: 0 10px;
+}

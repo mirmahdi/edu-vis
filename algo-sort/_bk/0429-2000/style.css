@@ -1,0 +1,194 @@
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  background: #f9fafb;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin: 20px 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.main-area {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Control Panel ---------- */
+.controls {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.middle-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 250px;
+}
+
+.slider-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.slider-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.slider-label {
+  text-align: right;
+  flex: 1;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.slider-value {
+  font-family: monospace;
+  width: 30px;
+  text-align: left;
+}
+
+.middle-column input[type="range"] {
+  width: 100%;
+}
+
+.middle-column select {
+  font-size: 14px;
+  padding: 4px;
+  width: 100%;
+}
+
+/* ---------- Buttons ---------- */
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 10px;
+}
+
+.button-grid button {
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 12px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100px;
+}
+
+.button-grid button:hover {
+  background: #0b5ed7;
+}
+
+/* ---------- Record Panel ---------- */
+.record-panel {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  width: 250px;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.record-panel h3 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.record-slider-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.record-slider-group input[type="range"] {
+  width: 100%;
+  margin-top: 4px;
+}
+
+#record-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+#record-list li {
+  margin-bottom: 8px;
+}
+
+/* ---------- Bar Display ---------- */
+#bar-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 400px;
+  margin: 0 auto 20px;
+  width: 90%;
+  background-color: white;
+  border: 1px solid #ccc;
+  overflow: hidden;
+}
+
+.bar {
+  margin: 0 1px;
+  background: teal;
+  transition: height 0.2s;
+}
+
+.bar.active {
+  background: red;
+}
+
+.bar.sorted {
+  background: limegreen;
+}
+
+/* ---------- Timer ---------- */
+.dashboard {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* ---------- Responsive Layout ---------- */
+@media (max-width: 768px) {
+  .main-area {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .controls,
+  .record-panel {
+    width: 90%;
+  }
+
+  .button-grid {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+  }
+
+  .button-grid button {
+    width: 100%;
+  }
+}

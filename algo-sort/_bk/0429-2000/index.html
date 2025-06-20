@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sorting Algorithms Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Sorting Algorithms Visualizer</h1>
+
+  <div class="main-area">
+    <div class="controls">
+      <div class="middle-column">
+        <div class="slider-block">
+          <div class="slider-row">
+            <span class="slider-value" id="thickness-value">5</span>
+            <span class="slider-label">Bar Thickness</span>
+          </div>
+          <input type="range" id="thickness" min="2" max="20" value="5">
+        </div>
+
+        <div class="slider-block">
+          <div class="slider-row">
+            <span class="slider-value" id="size-value">50</span>
+            <span class="slider-label">Number of Bars</span>
+          </div>
+          <input type="range" id="size" min="10" max="150" value="50">
+        </div>
+
+        <div class="slider-block">
+          <div class="slider-row">
+            <span class="slider-value" id="speed-value">50</span>
+            <span class="slider-label">Speed</span>
+          </div>
+          <input type="range" id="speed" min="1" max="100" value="50">
+        </div>
+
+        <label>
+          Algorithm
+          <select id="algorithm">
+            <option value="bubble">Bubble Sort</option>
+            <option value="selection">Selection Sort</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="button-grid">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="stop">Stop</button>
+        <button id="shuffle">Shuffle</button>
+      </div>
+    </div>
+
+    <div class="record-panel">
+      <h3>Sort Records</h3>
+      <div class="record-slider-group">
+        <div class="slider-row">
+          <span class="slider-value" id="base-speed-value">50</span>
+          <span class="slider-label">Normalize to Speed</span>
+        </div>
+        <input type="range" id="base-speed" min="1" max="100" value="50">
+      </div>
+      <ul id="record-list">
+        <li><strong>Bubble Sort:</strong> <span id="record-bubble">—</span></li>
+        <li><strong>Selection Sort:</strong> <span id="record-selection">—</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="dashboard">
+    <span id="timer">⏱ Time: 0.00s</span>
+  </div>
+
+  <div id="bar-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

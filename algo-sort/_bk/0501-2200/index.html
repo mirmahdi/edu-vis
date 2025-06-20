@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!--
+================================================================
+Project: Visual Learning Tools
+Module/File: index.html
+Description: Main HTML document for the sorting algorithm visualizer UI.
+
+Capabilities:
+- Layout and display of sorting controls and visualizer
+- Includes dynamic sliders, algorithm selector, and control buttons
+- Displays timer, comparisons, and recorded sort statistics
+
+Dependencies:
+- styles.css for styling and layout
+- scripts.js for controller logic
+- One module file per sorting algorithm
+
+Usage:
+- Load in a browser; interacts with scripts and modules via DOM
+
+Version: 0.1.0
+Last Updated: 2025-05-01
+================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sort Algorithms Visualizer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Sorting Algorithms Visualizer</h1>
+
+  <div class="main-area">
+    <!-- =============================== -->
+    <!-- Control Panel Area              -->
+    <!-- =============================== -->
+    <div class="controls">
+      <div class="control-grid">
+        <!-- Bar Thickness Row -->
+        <div class="control-label">Bar Thickness</div>
+        <div class="control-value" id="thickness-value">5</div>
+        <input type="range" id="thickness" min="2" max="20" value="5">
+        <button id="toggle-run" class="icon-button" title="Start">▶️</button>
+
+        <!-- Number of Bars Row -->
+        <div class="control-label">Number of Bars</div>
+        <div class="control-value" id="size-value">50</div>
+        <input type="range" id="size" min="10" max="150" value="50">
+        <button id="toggle-shuffle" class="icon-button" title="Shuffle">🔀</button>
+
+        <!-- Speed Row -->
+        <div class="control-label">Speed</div>
+        <div class="control-value" id="speed-value">50</div>
+        <input type="range" id="speed" min="1" max="100" value="50">
+
+				<!-- Voice Toggle Button + Small Slider -->
+				<div style="display: flex; flex-direction: column; align-items: center;">
+					<button id="voice" class="icon-button sound-on" title="Sound On">🔊</button>
+					<input type="range" id="volume" min="0" max="10" value="5" style="width: 40px; margin-top: 4px;" title="Volume">
+				</div>
+
+        <!-- Algorithm Dropdown Row -->
+        <div class="control-label">Algorithm</div>
+        <div class="control-value"></div>
+        <select id="algorithm">
+          <option value="bubble">Bubble Sort</option>
+          <option value="selection">Selection Sort</option>
+          <option value="insertion">Insertion Sort</option>
+          <option value="merge">Merge Sort</option>
+          <option value="quick">Quick Sort</option>
+          <option value="heap">Heap Sort</option>
+          <option value="shell">Shell Sort</option>
+          <option value="counting">Counting Sort</option>
+          <option value="radix">Radix Sort</option>
+          <option value="bucket">Bucket Sort</option>
+					<option value="comb">Comb Sort</option>
+					<option value="gnome">Gnome Sort</option>
+					<option value="cocktail">Cocktail Sort</option>
+        </select>
+        <div></div>
+      </div>
+    </div>
+
+    <!-- =============================== -->
+    <!-- Record Keeping Panel            -->
+    <!-- =============================== -->
+    <div class="record-panel">
+      <h3>Sort Records</h3>
+      <div class="record-slider-group">
+        <div class="slider-row">
+          <span class="slider-label">Normalize to Speed</span>
+          <span class="slider-value" id="base-speed-value">50</span>
+        </div>
+        <input type="range" id="base-speed" min="1" max="100" value="50">
+      </div>
+      <ul id="record-list">
+        <li><strong>Bubble Sort:</strong> <span id="record-bubble">—</span></li>
+        <li><strong>Selection Sort:</strong> <span id="record-selection">—</span></li>
+        <li><strong>Insertion Sort:</strong> <span id="record-insertion">—</span></li>
+        <li><strong>Merge Sort:</strong> <span id="record-merge">—</span></li>
+        <li><strong>Quick Sort:</strong> <span id="record-quick">—</span></li>
+        <li><strong>Heap Sort:</strong> <span id="record-heap">—</span></li>
+        <li><strong>Shell Sort:</strong> <span id="record-shell">—</span></li>
+        <li><strong>Counting Sort:</strong> <span id="record-counting">—</span></li>
+        <li><strong>Radix Sort:</strong> <span id="record-radix">—</span></li>
+        <li><strong>Bucket Sort:</strong> <span id="record-bucket">—</span></li>
+			  <li><strong>Comb Sort:</strong> <span id="record-comb">—</span></li>
+				<li><strong>Gnome Sort:</strong> <span id="record-gnome">—</span></li>
+				<li><strong>Cocktail Sort:</strong> <span id="record-cocktail">—</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- =============================== -->
+  <!-- Dashboard: Timer & Comparison   -->
+  <!-- =============================== -->
+  <div class="dashboard">
+    <span id="timer">⏱ Time: 0.00s</span>
+    <span id="comparison-count">🔍 Comparisons: 0</span>
+  </div>
+
+  <!-- =============================== -->
+  <!-- Visual Bar Container            -->
+  <!-- =============================== -->
+  <div id="bar-container"></div>
+
+  <!-- =============================== -->
+  <!-- Module Scripts                  -->
+  <!-- =============================== -->
+  <script src="scripts.js" type="module"></script>
+</body>
+</html>

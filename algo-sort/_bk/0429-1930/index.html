@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Sorting Algorithm Visualizer</h1>
+
+  <div class="controls">
+    <div class="left-column">
+      <label>
+        Algorithm:
+        <select id="algorithm">
+          <option value="bubble">Bubble Sort</option>
+          <option value="selection">Selection Sort</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="middle-column">
+      <label>Bar Thickness:
+        <input type="range" id="thickness" min="2" max="20" value="5">
+      </label>
+      <label>Number of Bars:
+        <input type="range" id="size" min="10" max="150" value="50">
+      </label>
+      <label>Speed:
+        <input type="range" id="speed" min="1" max="100" value="50">
+      </label>
+    </div>
+
+    <div class="right-column">
+      <button id="shuffle">Shuffle</button>
+      <button id="start">Start</button>
+      <button id="pause">Pause</button>
+      <button id="stop">Stop</button>
+    </div>
+  </div>
+
+  <div class="dashboard">
+    <span id="timer">⏱ Time: 0.00s</span>
+    <div id="history">
+      <h3>Sort History</h3>
+      <ul id="history-list"></ul>
+    </div>
+  </div>
+
+  <div id="bar-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

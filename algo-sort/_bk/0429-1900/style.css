@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin: 20px 0;
+  color: #333;
+}
+
+.controls {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.controls label,
+.controls select,
+.controls input,
+.controls button {
+  font-size: 16px;
+  padding: 5px;
+}
+
+#bar-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 400px;
+  margin: 20px auto;
+  width: 90%;
+  background-color: white;
+  border: 1px solid #ccc;
+  overflow: hidden;
+}
+
+.bar {
+  margin: 0 1px;
+  background: teal;
+  width: 5px;
+  transition: height 0.2s;
+}
+
+.bar.active {
+  background: red;
+}
+
+.bar.sorted {
+  background: limegreen;
+}

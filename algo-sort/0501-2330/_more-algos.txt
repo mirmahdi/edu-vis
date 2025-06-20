@@ -1,0 +1,17 @@
+✅ Worth Adding for Learning & Contrast
+
+Odd-Even Sort	Parallelizable variant of Bubble Sort
+
+
+🔍 Niche / Research-Oriented Algorithms
+
+TimSort	Hybrid of Merge and Insertion Sort (used in Python/Java)
+Bitonic Sort	Designed for parallel processors
+Cycle Sort	Minimizes number of writes — useful for memory-limited systems
+Pancake Sort	Uses only flip operations (visual and fun)
+
+
+⚠️ Advanced / Theoretical
+
+Bogo Sort	Random shuffling until sorted (humorous, inefficient)
+Stooge Sort	Recursive and inefficient — usually for theoretical contrast

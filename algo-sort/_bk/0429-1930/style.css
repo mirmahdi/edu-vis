@@ -1,0 +1,93 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin: 20px 0;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #ddd;
+  width: fit-content;
+  margin: 10px auto;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.middle-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.middle-column label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.right-column button {
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+#bar-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 400px;
+  margin: 20px auto;
+  width: 90%;
+  background-color: white;
+  border: 1px solid #ccc;
+  overflow: hidden;
+}
+
+.bar {
+  margin: 0 1px;
+  background: teal;
+  transition: height 0.2s;
+}
+
+.bar.active {
+  background: red;
+}
+
+.bar.sorted {
+  background: limegreen;
+}
+
+.dashboard {
+  margin-top: 20px;
+}
+
+#history {
+  margin-top: 10px;
+}
+
+#history-list {
+  list-style: none;
+  padding: 0;
+}
